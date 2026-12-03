@@ -1,0 +1,4 @@
+# Never commit the encryption key or generated images
+secret_access.key
+stego_output.png
+__pycache__/
